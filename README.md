@@ -2,7 +2,7 @@
 
 > ***To create a system where the very existence of the platform becomes the greatest threat to scammers and fake professionals.***
 
-**[🌐 Live Demo](https://workforce-regulatory-system.vercel.app)** &nbsp;·&nbsp; **[📖 Setup Guide](SETUP.md)** &nbsp;·&nbsp; **[📋 API Docs](Backend/API%20Docs/payloads_responses_v0.0.2.md)**
+**[📖 Setup Guide](SETUP.md)** &nbsp;·&nbsp; **[📋 API Docs](Backend/API%20Docs/payloads_responses_v0.0.2.md)**
 
 ---
 

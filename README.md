@@ -39,7 +39,7 @@ Candidate verifies exit docs     → exit completed     (or docs missing → dis
 
 Each status transition is permanent and timestamped. Nothing can be backdated.
 
-### Three-actor verification
+### Three-actor verification (Institute, Company, Candidate are main actors)
 
 | Actor | What they do |
 |---|---|
